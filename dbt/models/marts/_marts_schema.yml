@@ -1,0 +1,97 @@
+version: 2
+
+models:
+  - name: mart_fact_orders
+    description: "Incremental order-level fact table combining batch and streaming orders."
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+          - unique
+      - name: customer_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('mart_dim_customer')
+                field: customer_id
+      - name: order_date_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('mart_dim_date')
+                field: date_key
+      - name: source_system
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["olist_batch", "kinesis_stream"]
+
+  - name: mart_fact_order_items
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('mart_fact_orders')
+                field: order_id
+      - name: product_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('mart_dim_product')
+                field: product_id
+      - name: seller_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('mart_dim_seller')
+                field: seller_id
+
+  - name: mart_dim_customer
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique
+      - name: customer_segment
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["vip", "repeat", "one_time", "no_completed_orders"]
+
+  - name: mart_dim_product
+    columns:
+      - name: product_id
+        tests:
+          - not_null
+          - unique
+
+  - name: mart_dim_seller
+    columns:
+      - name: seller_id
+        tests:
+          - not_null
+          - unique
+
+  - name: mart_dim_date
+    columns:
+      - name: date_key
+        tests:
+          - not_null
+          - unique
+
+  - name: mart_daily_kpis
+    columns:
+      - name: full_date
+        tests:
+          - not_null
+      - name: total_orders
+        tests:
+          - not_null

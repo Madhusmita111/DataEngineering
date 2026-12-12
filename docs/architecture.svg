@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 540" width="1160" height="540" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2f7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1160" height="540" rx="12" fill="url(#bg)" stroke="#cbd5e1"/>
+  <text x="580" y="38" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Real-Time &amp; Batch E-Commerce Data Engineering Platform</text>
+  <text x="580" y="60" text-anchor="middle" font-size="13" fill="#475569">AWS Cost-Conscious Hybrid Architecture (Local Dev + AWS S3 / Kinesis / Glue / Redshift Upgrade Path)</text>
+
+  <!-- Sources -->
+  <rect x="30" y="95" width="180" height="80" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="120" y="125" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">Batch Source</text>
+  <text x="120" y="145" text-anchor="middle" font-size="11" fill="#1e40af">Olist E-Commerce CSVs</text>
+  <text x="120" y="162" text-anchor="middle" font-size="11" fill="#1e40af">9 Tables | 1.55M Rows</text>
+
+  <rect x="30" y="255" width="180" height="80" rx="8" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="120" y="285" text-anchor="middle" font-size="13" font-weight="700" fill="#4c1d95">Streaming Source</text>
+  <text x="120" y="305" text-anchor="middle" font-size="11" fill="#5b21b6">Python Order Simulator</text>
+  <text x="120" y="322" text-anchor="middle" font-size="11" fill="#5b21b6">source=kinesis_stream</text>
+
+  <!-- Ingestion -->
+  <rect x="255" y="95" width="180" height="80" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="345" y="125" text-anchor="middle" font-size="13" font-weight="700" fill="#0c4a6e">Batch Ingestion</text>
+  <text x="345" y="145" text-anchor="middle" font-size="11" fill="#0369a1">batch_ingestion.py</text>
+  <text x="345" y="162" text-anchor="middle" font-size="11" fill="#0369a1">boto3 S3 / Local + SHA256</text>
+
+  <rect x="255" y="255" width="180" height="80" rx="8" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.5"/>
+  <text x="345" y="285" text-anchor="middle" font-size="13" font-weight="700" fill="#581c87">Kinesis &amp; Consumer</text>
+  <text x="345" y="305" text-anchor="middle" font-size="11" fill="#6b21a8">AWS Kinesis / JSONL Spool</text>
+  <text x="345" y="322" text-anchor="middle" font-size="11" fill="#6b21a8">Spark Micro-Batch</text>
+
+  <!-- Medallion Lakehouse -->
+  <rect x="480" y="85" width="235" height="275" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+  <text x="597" y="110" text-anchor="middle" font-size="14" font-weight="700" fill="#78350f">Medallion Data Lake (S3 / Local)</text>
+
+  <rect x="500" y="125" width="195" height="52" rx="6" fill="#fef3c7" stroke="#b45309"/>
+  <text x="597" y="147" text-anchor="middle" font-size="12" font-weight="700" fill="#78350f">Bronze Layer</text>
+  <text x="597" y="165" text-anchor="middle" font-size="10.5" fill="#92400e">Raw CSV/JSON + Parquet Audit</text>
+
+  <rect x="500" y="190" width="195" height="52" rx="6" fill="#e2e8f0" stroke="#475569"/>
+  <text x="597" y="212" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">Silver Layer (PySpark / Glue)</text>
+  <text x="597" y="230" text-anchor="middle" font-size="10.5" fill="#334155">Cleaned, Typed, Deduplicated</text>
+
+  <rect x="500" y="255" width="195" height="44" rx="6" fill="#fee2e2" stroke="#dc2626"/>
+  <text x="597" y="275" text-anchor="middle" font-size="12" font-weight="700" fill="#7f1d1d">Quarantine + DQ Report</text>
+  <text x="597" y="291" text-anchor="middle" font-size="10.5" fill="#991b1b">Rejected Rows + Threshold Guard</text>
+
+  <rect x="500" y="309" width="195" height="40" rx="6" fill="#fef08a" stroke="#ca8a04"/>
+  <text x="597" y="328" text-anchor="middle" font-size="12" font-weight="700" fill="#713f12">Gold Star Schema</text>
+  <text x="597" y="343" text-anchor="middle" font-size="10.5" fill="#854d0e">Batch + Stream Unified Parquet</text>
+
+  <!-- Warehouse & dbt -->
+  <rect x="760" y="95" width="185" height="115" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="852" y="123" text-anchor="middle" font-size="13" font-weight="700" fill="#14532d">Data Warehouse</text>
+  <text x="852" y="143" text-anchor="middle" font-size="11" fill="#166534">SQLite / PostgreSQL (Docker)</text>
+  <text x="852" y="160" text-anchor="middle" font-size="11" fill="#166534">Amazon Redshift Serverless</text>
+  <text x="852" y="182" text-anchor="middle" font-size="11" font-weight="600" fill="#14532d">fact_orders + 4 dims</text>
+
+  <rect x="760" y="235" width="185" height="100" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+  <text x="852" y="263" text-anchor="middle" font-size="13" font-weight="700" fill="#064e3b">dbt Core + Tests</text>
+  <text x="852" y="283" text-anchor="middle" font-size="11" fill="#065f46">15 Models (Stg / Int / Mart)</text>
+  <text x="852" y="300" text-anchor="middle" font-size="11" fill="#065f46">57 Schema &amp; Singular Tests</text>
+  <text x="852" y="317" text-anchor="middle" font-size="11" fill="#065f46">Incremental Mart Loading</text>
+
+  <!-- BI -->
+  <rect x="985" y="165" width="145" height="110" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="1057" y="198" text-anchor="middle" font-size="13" font-weight="700" fill="#881337">BI &amp; Analytics</text>
+  <text x="1057" y="218" text-anchor="middle" font-size="11" fill="#9f1239">Power BI Desktop</text>
+  <text x="1057" y="235" text-anchor="middle" font-size="11" fill="#9f1239">SQLite / Postgres</text>
+  <text x="1057" y="252" text-anchor="middle" font-size="11" fill="#9f1239">KPIs &amp; Delivery SLA</text>
+
+  <!-- Orchestration / CI / IaC Footer -->
+  <rect x="30" y="405" width="1100" height="105" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="580" y="430" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Orchestration, Reliability, Infrastructure &amp; CI/CD</text>
+  <text x="200" y="460" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">Apache Airflow (Docker)</text>
+  <text x="200" y="480" text-anchor="middle" font-size="10.5" fill="#475569">Daily &amp; 15-min DAGs, Retries, Slack Alerts</text>
+  <text x="500" y="460" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">Observability &amp; Auditing</text>
+  <text x="500" y="480" text-anchor="middle" font-size="10.5" fill="#475569">pipeline_run_logs + Quarantine % Gate</text>
+  <text x="790" y="460" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">Terraform IaC (AWS)</text>
+  <text x="790" y="480" text-anchor="middle" font-size="10.5" fill="#475569">S3 Lifecycle, Kinesis, Glue, IAM, Budget</text>
+  <text x="1025" y="460" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">GitHub Actions CI</text>
+  <text x="1025" y="480" text-anchor="middle" font-size="10.5" fill="#475569">Ruff, SQLFluff, dbt parse, Pytest</text>
+
+  <!-- Arrows -->
+  <line x1="210" y1="135" x2="253" y2="135" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="210" y1="295" x2="253" y2="295" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="435" y1="135" x2="498" y2="148" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="435" y1="295" x2="498" y2="220" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="695" y1="328" x2="758" y2="160" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="852" y1="210" x2="852" y2="233" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="945" y1="160" x2="983" y2="205" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="945" y1="285" x2="983" y2="235" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+</svg>

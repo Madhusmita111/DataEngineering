@@ -1,0 +1,19 @@
+version: 2
+
+sources:
+  - name: raw_gold
+    schema: raw_gold
+    description: "Gold-layer Parquet tables loaded from PySpark into the warehouse."
+    tables:
+      - name: fact_orders
+        description: "Order-level fact table from batch and streaming sources."
+      - name: fact_order_items
+        description: "Order line-item fact table."
+      - name: dim_customer
+        description: "Customer dimension with geolocation attributes."
+      - name: dim_product
+        description: "Product dimension with translated English category names."
+      - name: dim_seller
+        description: "Seller dimension with geolocation attributes."
+      - name: dim_date
+        description: "Calendar date dimension."

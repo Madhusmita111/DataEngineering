@@ -1,0 +1,211 @@
+{
+  "source_system_breakdown": [
+    {
+      "source_system": "olist_batch",
+      "orders": 99433,
+      "total_payment_brl": 16007493.2,
+      "avg_order_value_brl": 160.99
+    },
+    {
+      "source_system": "kinesis_stream",
+      "orders": 75,
+      "total_payment_brl": 73710.6,
+      "avg_order_value_brl": 982.81
+    }
+  ],
+  "delivery_sla": {
+    "delivered_orders": 96478,
+    "late_orders": 7826,
+    "late_delivery_pct": 8.11,
+    "avg_delivery_days": 12.56
+  },
+  "top_categories": [
+    {
+      "category": "health_beauty",
+      "orders": 8841,
+      "units_sold": 9675,
+      "item_revenue_brl": 1265513.17,
+      "total_gmv_brl": 1448294.82
+    },
+    {
+      "category": "watches_gifts",
+      "orders": 5626,
+      "units_sold": 5993,
+      "item_revenue_brl": 1206388.8,
+      "total_gmv_brl": 1306933.15
+    },
+    {
+      "category": "bed_bath_table",
+      "orders": 9428,
+      "units_sold": 11126,
+      "item_revenue_brl": 1050146.96,
+      "total_gmv_brl": 1255125.09
+    },
+    {
+      "category": "sports_leisure",
+      "orders": 7723,
+      "units_sold": 8644,
+      "item_revenue_brl": 989962.09,
+      "total_gmv_brl": 1158628.82
+    },
+    {
+      "category": "computers_accessories",
+      "orders": 6692,
+      "units_sold": 7830,
+      "item_revenue_brl": 917438.85,
+      "total_gmv_brl": 1064823.76
+    },
+    {
+      "category": "furniture_decor",
+      "orders": 6457,
+      "units_sold": 8342,
+      "item_revenue_brl": 732731.89,
+      "total_gmv_brl": 905768.57
+    },
+    {
+      "category": "housewares",
+      "orders": 5886,
+      "units_sold": 6966,
+      "item_revenue_brl": 635725.38,
+      "total_gmv_brl": 781990.25
+    },
+    {
+      "category": "cool_stuff",
+      "orders": 3644,
+      "units_sold": 3808,
+      "item_revenue_brl": 642145.71,
+      "total_gmv_brl": 726404.17
+    },
+    {
+      "category": "auto",
+      "orders": 3898,
+      "units_sold": 4236,
+      "item_revenue_brl": 593117.93,
+      "total_gmv_brl": 685845.47
+    },
+    {
+      "category": "garden_tools",
+      "orders": 3522,
+      "units_sold": 4351,
+      "item_revenue_brl": 492831.82,
+      "total_gmv_brl": 591921.61
+    }
+  ],
+  "top_states": [
+    {
+      "state": "SP",
+      "orders": 41761,
+      "total_payment_brl": 6016805.2
+    },
+    {
+      "state": "RJ",
+      "orders": 12859,
+      "total_payment_brl": 2157688.16
+    },
+    {
+      "state": "MG",
+      "orders": 11642,
+      "total_payment_brl": 1879009.59
+    },
+    {
+      "state": "RS",
+      "orders": 5471,
+      "total_payment_brl": 894967.76
+    },
+    {
+      "state": "PR",
+      "orders": 5061,
+      "total_payment_brl": 823690.18
+    },
+    {
+      "state": "SC",
+      "orders": 3643,
+      "total_payment_brl": 630358.23
+    },
+    {
+      "state": "BA",
+      "orders": 3382,
+      "total_payment_brl": 617276.2
+    },
+    {
+      "state": "DF",
+      "orders": 2142,
+      "total_payment_brl": 357078.96
+    },
+    {
+      "state": "ES",
+      "orders": 2033,
+      "total_payment_brl": 325967.55
+    },
+    {
+      "state": "GO",
+      "orders": 2021,
+      "total_payment_brl": 351057.61
+    }
+  ],
+  "payment_methods": [
+    {
+      "primary_payment_type": "credit_card",
+      "order_count": 74985,
+      "total_payment_brl": 12558979.82,
+      "avg_max_installments": 3.55
+    },
+    {
+      "primary_payment_type": "boleto",
+      "order_count": 19803,
+      "total_payment_brl": 2886055.33,
+      "avg_max_installments": 1.0
+    },
+    {
+      "primary_payment_type": "voucher",
+      "order_count": 3170,
+      "total_payment_brl": 405970.4,
+      "avg_max_installments": 1.15
+    },
+    {
+      "primary_payment_type": "debit_card",
+      "order_count": 1546,
+      "total_payment_brl": 230198.25,
+      "avg_max_installments": 1.03
+    },
+    {
+      "primary_payment_type": "not_defined",
+      "order_count": 3,
+      "total_payment_brl": 0.0,
+      "avg_max_installments": 1.0
+    },
+    {
+      "primary_payment_type": "unknown",
+      "order_count": 1,
+      "total_payment_brl": 0.0,
+      "avg_max_installments": 0.0
+    }
+  ],
+  "customer_segments": [
+    {
+      "customer_segment": "one_time",
+      "unique_customers": 90984,
+      "segment_revenue_brl": 13119984.63,
+      "avg_ltv_brl": 144.2
+    },
+    {
+      "customer_segment": "vip",
+      "unique_customers": 1412,
+      "segment_revenue_brl": 2020380.09,
+      "avg_ltv_brl": 1430.86
+    },
+    {
+      "customer_segment": "repeat",
+      "unique_customers": 2586,
+      "segment_revenue_brl": 671103.97,
+      "avg_ltv_brl": 259.51
+    }
+  ],
+  "monthly_order_trend_count": 26,
+  "peak_month": {
+    "order_year": 2017,
+    "order_month": 11,
+    "orders": 7543,
+    "revenue_brl": 1194747.97
+  }
+}

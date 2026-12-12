@@ -1,0 +1,510 @@
+{
+  "tables": [
+    {
+      "file": "olist_customers_dataset.csv",
+      "rows": 99441,
+      "columns": 5,
+      "exact_duplicate_rows": 0,
+      "candidate_key": [
+        "customer_id"
+      ],
+      "candidate_key_unique_rows": 99441,
+      "is_candidate_key_unique": true,
+      "columns_profile": {
+        "customer_id": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 99441
+        },
+        "customer_unique_id": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 96096
+        },
+        "customer_zip_code_prefix": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "int64",
+          "nunique": 14994
+        },
+        "customer_city": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 4119
+        },
+        "customer_state": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 27
+        }
+      }
+    },
+    {
+      "file": "olist_geolocation_dataset.csv",
+      "rows": 1000163,
+      "columns": 5,
+      "exact_duplicate_rows": 261831,
+      "candidate_key": [
+        "geolocation_zip_code_prefix"
+      ],
+      "candidate_key_unique_rows": 19015,
+      "is_candidate_key_unique": false,
+      "columns_profile": {
+        "geolocation_zip_code_prefix": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "int64",
+          "nunique": 19015
+        },
+        "geolocation_lat": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "float64",
+          "nunique": 717360
+        },
+        "geolocation_lng": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "float64",
+          "nunique": 717613
+        },
+        "geolocation_city": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 8011
+        },
+        "geolocation_state": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 27
+        }
+      }
+    },
+    {
+      "file": "olist_order_items_dataset.csv",
+      "rows": 112650,
+      "columns": 7,
+      "exact_duplicate_rows": 0,
+      "candidate_key": [
+        "order_id",
+        "order_item_id"
+      ],
+      "candidate_key_unique_rows": 112650,
+      "is_candidate_key_unique": true,
+      "columns_profile": {
+        "order_id": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 98666
+        },
+        "order_item_id": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "int64",
+          "nunique": 21
+        },
+        "product_id": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 32951
+        },
+        "seller_id": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 3095
+        },
+        "shipping_limit_date": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 93318
+        },
+        "price": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "float64",
+          "nunique": 5968
+        },
+        "freight_value": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "float64",
+          "nunique": 6999
+        }
+      }
+    },
+    {
+      "file": "olist_order_payments_dataset.csv",
+      "rows": 103886,
+      "columns": 5,
+      "exact_duplicate_rows": 0,
+      "candidate_key": [
+        "order_id",
+        "payment_sequential"
+      ],
+      "candidate_key_unique_rows": 103886,
+      "is_candidate_key_unique": true,
+      "columns_profile": {
+        "order_id": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 99440
+        },
+        "payment_sequential": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "int64",
+          "nunique": 29
+        },
+        "payment_type": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 5
+        },
+        "payment_installments": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "int64",
+          "nunique": 24
+        },
+        "payment_value": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "float64",
+          "nunique": 29077
+        }
+      }
+    },
+    {
+      "file": "olist_order_reviews_dataset.csv",
+      "rows": 99224,
+      "columns": 7,
+      "exact_duplicate_rows": 0,
+      "candidate_key": [
+        "review_id"
+      ],
+      "candidate_key_unique_rows": 98410,
+      "is_candidate_key_unique": false,
+      "columns_profile": {
+        "review_id": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 98410
+        },
+        "order_id": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 98673
+        },
+        "review_score": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "int64",
+          "nunique": 5
+        },
+        "review_comment_title": {
+          "null_count": 87656,
+          "null_pct": 88.34,
+          "dtype": "object",
+          "nunique": 4527
+        },
+        "review_comment_message": {
+          "null_count": 58247,
+          "null_pct": 58.7,
+          "dtype": "object",
+          "nunique": 36159
+        },
+        "review_creation_date": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 636
+        },
+        "review_answer_timestamp": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 98248
+        }
+      }
+    },
+    {
+      "file": "olist_orders_dataset.csv",
+      "rows": 99441,
+      "columns": 8,
+      "exact_duplicate_rows": 0,
+      "candidate_key": [
+        "order_id"
+      ],
+      "candidate_key_unique_rows": 99441,
+      "is_candidate_key_unique": true,
+      "columns_profile": {
+        "order_id": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 99441
+        },
+        "customer_id": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 99441
+        },
+        "order_status": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 8
+        },
+        "order_purchase_timestamp": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 98875
+        },
+        "order_approved_at": {
+          "null_count": 160,
+          "null_pct": 0.16,
+          "dtype": "object",
+          "nunique": 90733
+        },
+        "order_delivered_carrier_date": {
+          "null_count": 1783,
+          "null_pct": 1.79,
+          "dtype": "object",
+          "nunique": 81018
+        },
+        "order_delivered_customer_date": {
+          "null_count": 2965,
+          "null_pct": 2.98,
+          "dtype": "object",
+          "nunique": 95664
+        },
+        "order_estimated_delivery_date": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 459
+        }
+      }
+    },
+    {
+      "file": "olist_products_dataset.csv",
+      "rows": 32951,
+      "columns": 9,
+      "exact_duplicate_rows": 0,
+      "candidate_key": [
+        "product_id"
+      ],
+      "candidate_key_unique_rows": 32951,
+      "is_candidate_key_unique": true,
+      "columns_profile": {
+        "product_id": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 32951
+        },
+        "product_category_name": {
+          "null_count": 610,
+          "null_pct": 1.85,
+          "dtype": "object",
+          "nunique": 73
+        },
+        "product_name_lenght": {
+          "null_count": 610,
+          "null_pct": 1.85,
+          "dtype": "float64",
+          "nunique": 66
+        },
+        "product_description_lenght": {
+          "null_count": 610,
+          "null_pct": 1.85,
+          "dtype": "float64",
+          "nunique": 2960
+        },
+        "product_photos_qty": {
+          "null_count": 610,
+          "null_pct": 1.85,
+          "dtype": "float64",
+          "nunique": 19
+        },
+        "product_weight_g": {
+          "null_count": 2,
+          "null_pct": 0.01,
+          "dtype": "float64",
+          "nunique": 2204
+        },
+        "product_length_cm": {
+          "null_count": 2,
+          "null_pct": 0.01,
+          "dtype": "float64",
+          "nunique": 99
+        },
+        "product_height_cm": {
+          "null_count": 2,
+          "null_pct": 0.01,
+          "dtype": "float64",
+          "nunique": 102
+        },
+        "product_width_cm": {
+          "null_count": 2,
+          "null_pct": 0.01,
+          "dtype": "float64",
+          "nunique": 95
+        }
+      }
+    },
+    {
+      "file": "olist_sellers_dataset.csv",
+      "rows": 3095,
+      "columns": 4,
+      "exact_duplicate_rows": 0,
+      "candidate_key": [
+        "seller_id"
+      ],
+      "candidate_key_unique_rows": 3095,
+      "is_candidate_key_unique": true,
+      "columns_profile": {
+        "seller_id": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 3095
+        },
+        "seller_zip_code_prefix": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "int64",
+          "nunique": 2246
+        },
+        "seller_city": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 611
+        },
+        "seller_state": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 23
+        }
+      }
+    },
+    {
+      "file": "product_category_name_translation.csv",
+      "rows": 71,
+      "columns": 2,
+      "exact_duplicate_rows": 0,
+      "candidate_key": [
+        "product_category_name"
+      ],
+      "candidate_key_unique_rows": 71,
+      "is_candidate_key_unique": true,
+      "columns_profile": {
+        "product_category_name": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 71
+        },
+        "product_category_name_english": {
+          "null_count": 0,
+          "null_pct": 0.0,
+          "dtype": "object",
+          "nunique": 71
+        }
+      }
+    }
+  ],
+  "foreign_key_checks": [
+    {
+      "child": "olist_orders_dataset.csv.customer_id",
+      "parent": "olist_customers_dataset.csv.customer_id",
+      "non_null_child_rows": 99441,
+      "orphan_rows": 0,
+      "orphan_distinct_values": 0
+    },
+    {
+      "child": "olist_order_items_dataset.csv.order_id",
+      "parent": "olist_orders_dataset.csv.order_id",
+      "non_null_child_rows": 112650,
+      "orphan_rows": 0,
+      "orphan_distinct_values": 0
+    },
+    {
+      "child": "olist_order_items_dataset.csv.product_id",
+      "parent": "olist_products_dataset.csv.product_id",
+      "non_null_child_rows": 112650,
+      "orphan_rows": 0,
+      "orphan_distinct_values": 0
+    },
+    {
+      "child": "olist_order_items_dataset.csv.seller_id",
+      "parent": "olist_sellers_dataset.csv.seller_id",
+      "non_null_child_rows": 112650,
+      "orphan_rows": 0,
+      "orphan_distinct_values": 0
+    },
+    {
+      "child": "olist_order_payments_dataset.csv.order_id",
+      "parent": "olist_orders_dataset.csv.order_id",
+      "non_null_child_rows": 103886,
+      "orphan_rows": 0,
+      "orphan_distinct_values": 0
+    },
+    {
+      "child": "olist_order_reviews_dataset.csv.order_id",
+      "parent": "olist_orders_dataset.csv.order_id",
+      "non_null_child_rows": 99224,
+      "orphan_rows": 0,
+      "orphan_distinct_values": 0
+    },
+    {
+      "child": "olist_products_dataset.csv.product_category_name",
+      "parent": "product_category_name_translation.csv.product_category_name",
+      "non_null_child_rows": 32341,
+      "orphan_rows": 13,
+      "orphan_distinct_values": 2
+    }
+  ],
+  "business_baseline": {
+    "total_orders": 99441,
+    "unique_customers_by_unique_id": 96096,
+    "order_purchase_min": "2016-09-04 21:15:19",
+    "order_purchase_max": "2018-10-17 17:30:18",
+    "order_status_counts": {
+      "delivered": 96478,
+      "shipped": 1107,
+      "canceled": 625,
+      "unavailable": 609,
+      "invoiced": 314,
+      "processing": 301,
+      "created": 5,
+      "approved": 2
+    },
+    "total_order_items": 112650,
+    "total_item_price_brl": 13591643.7,
+    "total_freight_brl": 2251909.54,
+    "total_payment_brl": 16008872.12,
+    "delivered_orders_evaluated": 96470,
+    "late_delivery_count": 7826,
+    "late_delivery_pct": 8.11,
+    "avg_delivery_days": 12.56
+  }
+}
