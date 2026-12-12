@@ -1,0 +1,840 @@
+{
+  "source_systems": [
+    {
+      "source_system": "olist_batch",
+      "total_orders": 99433,
+      "total_payment_brl": 16007493.2,
+      "avg_order_value_brl": 160.99
+    },
+    {
+      "source_system": "kinesis_stream",
+      "total_orders": 75,
+      "total_payment_brl": 73710.6,
+      "avg_order_value_brl": 982.81
+    }
+  ],
+  "delivery_sla": {
+    "delivered_orders": 96478,
+    "late_orders": 7826,
+    "late_delivery_pct": 8.11,
+    "avg_delivery_days": 12.56
+  },
+  "monthly_trend": [
+    {
+      "period": "2016-09",
+      "year": 2016,
+      "month": 9,
+      "source_system": "olist_batch",
+      "total_orders": 4,
+      "item_revenue_brl": 267.36,
+      "freight_revenue_brl": 87.39,
+      "total_payment_brl": 252.24
+    },
+    {
+      "period": "2016-10",
+      "year": 2016,
+      "month": 10,
+      "source_system": "olist_batch",
+      "total_orders": 324,
+      "item_revenue_brl": 49507.66,
+      "freight_revenue_brl": 7301.18,
+      "total_payment_brl": 59090.48
+    },
+    {
+      "period": "2016-12",
+      "year": 2016,
+      "month": 12,
+      "source_system": "olist_batch",
+      "total_orders": 1,
+      "item_revenue_brl": 10.9,
+      "freight_revenue_brl": 8.72,
+      "total_payment_brl": 19.62
+    },
+    {
+      "period": "2017-01",
+      "year": 2017,
+      "month": 1,
+      "source_system": "olist_batch",
+      "total_orders": 800,
+      "item_revenue_brl": 120312.87,
+      "freight_revenue_brl": 16875.62,
+      "total_payment_brl": 138488.04
+    },
+    {
+      "period": "2017-02",
+      "year": 2017,
+      "month": 2,
+      "source_system": "olist_batch",
+      "total_orders": 1780,
+      "item_revenue_brl": 247303.02,
+      "freight_revenue_brl": 38977.6,
+      "total_payment_brl": 291908.01
+    },
+    {
+      "period": "2017-03",
+      "year": 2017,
+      "month": 3,
+      "source_system": "olist_batch",
+      "total_orders": 2682,
+      "item_revenue_brl": 374344.3,
+      "freight_revenue_brl": 57704.29,
+      "total_payment_brl": 449863.6
+    },
+    {
+      "period": "2017-04",
+      "year": 2017,
+      "month": 4,
+      "source_system": "olist_batch",
+      "total_orders": 2404,
+      "item_revenue_brl": 359927.23,
+      "freight_revenue_brl": 52495.01,
+      "total_payment_brl": 417788.03
+    },
+    {
+      "period": "2017-05",
+      "year": 2017,
+      "month": 5,
+      "source_system": "olist_batch",
+      "total_orders": 3699,
+      "item_revenue_brl": 505892.14,
+      "freight_revenue_brl": 80104.81,
+      "total_payment_brl": 592724.82
+    },
+    {
+      "period": "2017-06",
+      "year": 2017,
+      "month": 6,
+      "source_system": "olist_batch",
+      "total_orders": 3245,
+      "item_revenue_brl": 433038.6,
+      "freight_revenue_brl": 69924.44,
+      "total_payment_brl": 511276.38
+    },
+    {
+      "period": "2017-07",
+      "year": 2017,
+      "month": 7,
+      "source_system": "olist_batch",
+      "total_orders": 4026,
+      "item_revenue_brl": 498031.48,
+      "freight_revenue_brl": 86940.14,
+      "total_payment_brl": 592382.92
+    },
+    {
+      "period": "2017-08",
+      "year": 2017,
+      "month": 8,
+      "source_system": "olist_batch",
+      "total_orders": 4331,
+      "item_revenue_brl": 573971.68,
+      "freight_revenue_brl": 94232.92,
+      "total_payment_brl": 674396.32
+    },
+    {
+      "period": "2017-09",
+      "year": 2017,
+      "month": 9,
+      "source_system": "olist_batch",
+      "total_orders": 4285,
+      "item_revenue_brl": 624401.69,
+      "freight_revenue_brl": 95997.22,
+      "total_payment_brl": 727762.45
+    },
+    {
+      "period": "2017-10",
+      "year": 2017,
+      "month": 10,
+      "source_system": "olist_batch",
+      "total_orders": 4631,
+      "item_revenue_brl": 664219.43,
+      "freight_revenue_brl": 105092.94,
+      "total_payment_brl": 779677.88
+    },
+    {
+      "period": "2017-11",
+      "year": 2017,
+      "month": 11,
+      "source_system": "olist_batch",
+      "total_orders": 7543,
+      "item_revenue_brl": 1010154.07,
+      "freight_revenue_brl": 168854.87,
+      "total_payment_brl": 1194747.97
+    },
+    {
+      "period": "2017-12",
+      "year": 2017,
+      "month": 12,
+      "source_system": "olist_batch",
+      "total_orders": 5673,
+      "item_revenue_brl": 743914.17,
+      "freight_revenue_brl": 119633.06,
+      "total_payment_brl": 878401.48
+    },
+    {
+      "period": "2018-01",
+      "year": 2018,
+      "month": 1,
+      "source_system": "olist_batch",
+      "total_orders": 7269,
+      "item_revenue_brl": 950030.36,
+      "freight_revenue_brl": 157271.53,
+      "total_payment_brl": 1115004.18
+    },
+    {
+      "period": "2018-02",
+      "year": 2018,
+      "month": 2,
+      "source_system": "olist_batch",
+      "total_orders": 6728,
+      "item_revenue_brl": 844178.71,
+      "freight_revenue_brl": 142730.25,
+      "total_payment_brl": 992463.34
+    },
+    {
+      "period": "2018-03",
+      "year": 2018,
+      "month": 3,
+      "source_system": "olist_batch",
+      "total_orders": 7211,
+      "item_revenue_brl": 983213.44,
+      "freight_revenue_brl": 171913.38,
+      "total_payment_brl": 1159652.12
+    },
+    {
+      "period": "2018-04",
+      "year": 2018,
+      "month": 4,
+      "source_system": "olist_batch",
+      "total_orders": 6939,
+      "item_revenue_brl": 996647.75,
+      "freight_revenue_brl": 163050.29,
+      "total_payment_brl": 1160785.48
+    },
+    {
+      "period": "2018-05",
+      "year": 2018,
+      "month": 5,
+      "source_system": "olist_batch",
+      "total_orders": 6873,
+      "item_revenue_brl": 996517.68,
+      "freight_revenue_brl": 153264.14,
+      "total_payment_brl": 1153982.15
+    },
+    {
+      "period": "2018-06",
+      "year": 2018,
+      "month": 6,
+      "source_system": "olist_batch",
+      "total_orders": 6164,
+      "item_revenue_brl": 864638.42,
+      "freight_revenue_brl": 157509.36,
+      "total_payment_brl": 1023351.17
+    },
+    {
+      "period": "2018-07",
+      "year": 2018,
+      "month": 7,
+      "source_system": "olist_batch",
+      "total_orders": 6289,
+      "item_revenue_brl": 895040.23,
+      "freight_revenue_brl": 163167.04,
+      "total_payment_brl": 1066019.99
+    },
+    {
+      "period": "2018-08",
+      "year": 2018,
+      "month": 8,
+      "source_system": "olist_batch",
+      "total_orders": 6512,
+      "item_revenue_brl": 854686.33,
+      "freight_revenue_brl": 148622.14,
+      "total_payment_brl": 1022425.32
+    },
+    {
+      "period": "2018-09",
+      "year": 2018,
+      "month": 9,
+      "source_system": "olist_batch",
+      "total_orders": 16,
+      "item_revenue_brl": 145.0,
+      "freight_revenue_brl": 21.46,
+      "total_payment_brl": 4439.54
+    },
+    {
+      "period": "2018-10",
+      "year": 2018,
+      "month": 10,
+      "source_system": "olist_batch",
+      "total_orders": 4,
+      "item_revenue_brl": 0.0,
+      "freight_revenue_brl": 0.0,
+      "total_payment_brl": 589.67
+    },
+    {
+      "period": "2026-12",
+      "year": 2026,
+      "month": 12,
+      "source_system": "kinesis_stream",
+      "total_orders": 75,
+      "item_revenue_brl": 71620.82,
+      "freight_revenue_brl": 2089.78,
+      "total_payment_brl": 73710.6
+    }
+  ],
+  "top_categories": [
+    {
+      "product_category_en": "health_beauty",
+      "total_orders": 8841,
+      "units_sold": 9675,
+      "gross_revenue_brl": 1265513.17,
+      "total_gmv_brl": 1448294.82
+    },
+    {
+      "product_category_en": "watches_gifts",
+      "total_orders": 5626,
+      "units_sold": 5993,
+      "gross_revenue_brl": 1206388.8,
+      "total_gmv_brl": 1306933.15
+    },
+    {
+      "product_category_en": "bed_bath_table",
+      "total_orders": 9428,
+      "units_sold": 11126,
+      "gross_revenue_brl": 1050146.96,
+      "total_gmv_brl": 1255125.09
+    },
+    {
+      "product_category_en": "sports_leisure",
+      "total_orders": 7723,
+      "units_sold": 8644,
+      "gross_revenue_brl": 989962.09,
+      "total_gmv_brl": 1158628.82
+    },
+    {
+      "product_category_en": "computers_accessories",
+      "total_orders": 6692,
+      "units_sold": 7830,
+      "gross_revenue_brl": 917438.85,
+      "total_gmv_brl": 1064823.76
+    },
+    {
+      "product_category_en": "furniture_decor",
+      "total_orders": 6457,
+      "units_sold": 8342,
+      "gross_revenue_brl": 732731.89,
+      "total_gmv_brl": 905768.57
+    },
+    {
+      "product_category_en": "housewares",
+      "total_orders": 5886,
+      "units_sold": 6966,
+      "gross_revenue_brl": 635725.38,
+      "total_gmv_brl": 781990.25
+    },
+    {
+      "product_category_en": "cool_stuff",
+      "total_orders": 3644,
+      "units_sold": 3808,
+      "gross_revenue_brl": 642145.71,
+      "total_gmv_brl": 726404.17
+    },
+    {
+      "product_category_en": "auto",
+      "total_orders": 3898,
+      "units_sold": 4236,
+      "gross_revenue_brl": 593117.93,
+      "total_gmv_brl": 685845.47
+    },
+    {
+      "product_category_en": "garden_tools",
+      "total_orders": 3522,
+      "units_sold": 4351,
+      "gross_revenue_brl": 492831.82,
+      "total_gmv_brl": 591921.61
+    },
+    {
+      "product_category_en": "toys",
+      "total_orders": 3885,
+      "units_sold": 4116,
+      "gross_revenue_brl": 483757.61,
+      "total_gmv_brl": 561167.93
+    },
+    {
+      "product_category_en": "baby",
+      "total_orders": 2889,
+      "units_sold": 3069,
+      "gross_revenue_brl": 413526.97,
+      "total_gmv_brl": 481981.28
+    }
+  ],
+  "states": [
+    {
+      "state": "SP",
+      "total_orders": 41761,
+      "unique_customers": 40295,
+      "total_revenue_brl": 6016805.2,
+      "late_delivery_pct": 5.89,
+      "avg_delivery_days": 8.76
+    },
+    {
+      "state": "RJ",
+      "total_orders": 12859,
+      "unique_customers": 12384,
+      "total_revenue_brl": 2157688.16,
+      "late_delivery_pct": 13.47,
+      "avg_delivery_days": 15.3
+    },
+    {
+      "state": "MG",
+      "total_orders": 11642,
+      "unique_customers": 11259,
+      "total_revenue_brl": 1879009.59,
+      "late_delivery_pct": 5.61,
+      "avg_delivery_days": 12.01
+    },
+    {
+      "state": "RS",
+      "total_orders": 5471,
+      "unique_customers": 5276,
+      "total_revenue_brl": 894967.76,
+      "late_delivery_pct": 7.15,
+      "avg_delivery_days": 15.3
+    },
+    {
+      "state": "PR",
+      "total_orders": 5061,
+      "unique_customers": 4882,
+      "total_revenue_brl": 823690.18,
+      "late_delivery_pct": 4.99,
+      "avg_delivery_days": 11.99
+    },
+    {
+      "state": "SC",
+      "total_orders": 3643,
+      "unique_customers": 3534,
+      "total_revenue_brl": 630358.23,
+      "late_delivery_pct": 9.75,
+      "avg_delivery_days": 14.95
+    },
+    {
+      "state": "BA",
+      "total_orders": 3382,
+      "unique_customers": 3277,
+      "total_revenue_brl": 617276.2,
+      "late_delivery_pct": 14.04,
+      "avg_delivery_days": 19.34
+    },
+    {
+      "state": "DF",
+      "total_orders": 2142,
+      "unique_customers": 2075,
+      "total_revenue_brl": 357078.96,
+      "late_delivery_pct": 7.07,
+      "avg_delivery_days": 12.97
+    },
+    {
+      "state": "ES",
+      "total_orders": 2033,
+      "unique_customers": 1964,
+      "total_revenue_brl": 325967.55,
+      "late_delivery_pct": 12.23,
+      "avg_delivery_days": 15.79
+    },
+    {
+      "state": "GO",
+      "total_orders": 2021,
+      "unique_customers": 1952,
+      "total_revenue_brl": 351057.61,
+      "late_delivery_pct": 8.18,
+      "avg_delivery_days": 15.61
+    },
+    {
+      "state": "PE",
+      "total_orders": 1652,
+      "unique_customers": 1609,
+      "total_revenue_brl": 324850.44,
+      "late_delivery_pct": 10.8,
+      "avg_delivery_days": 18.45
+    },
+    {
+      "state": "CE",
+      "total_orders": 1338,
+      "unique_customers": 1313,
+      "total_revenue_brl": 280076.81,
+      "late_delivery_pct": 15.32,
+      "avg_delivery_days": 21.27
+    },
+    {
+      "state": "PA",
+      "total_orders": 975,
+      "unique_customers": 949,
+      "total_revenue_brl": 218295.85,
+      "late_delivery_pct": 12.37,
+      "avg_delivery_days": 23.77
+    },
+    {
+      "state": "MT",
+      "total_orders": 907,
+      "unique_customers": 876,
+      "total_revenue_brl": 187029.29,
+      "late_delivery_pct": 6.77,
+      "avg_delivery_days": 18.06
+    },
+    {
+      "state": "MA",
+      "total_orders": 747,
+      "unique_customers": 726,
+      "total_revenue_brl": 152523.02,
+      "late_delivery_pct": 19.67,
+      "avg_delivery_days": 21.57
+    },
+    {
+      "state": "MS",
+      "total_orders": 715,
+      "unique_customers": 694,
+      "total_revenue_brl": 137534.84,
+      "late_delivery_pct": 11.55,
+      "avg_delivery_days": 15.62
+    },
+    {
+      "state": "PB",
+      "total_orders": 536,
+      "unique_customers": 519,
+      "total_revenue_brl": 141545.72,
+      "late_delivery_pct": 11.03,
+      "avg_delivery_days": 20.43
+    },
+    {
+      "state": "PI",
+      "total_orders": 495,
+      "unique_customers": 482,
+      "total_revenue_brl": 108523.97,
+      "late_delivery_pct": 15.97,
+      "avg_delivery_days": 19.46
+    },
+    {
+      "state": "RN",
+      "total_orders": 489,
+      "unique_customers": 474,
+      "total_revenue_brl": 108389.61,
+      "late_delivery_pct": 10.76,
+      "avg_delivery_days": 19.28
+    },
+    {
+      "state": "AL",
+      "total_orders": 413,
+      "unique_customers": 401,
+      "total_revenue_brl": 96962.06,
+      "late_delivery_pct": 23.93,
+      "avg_delivery_days": 24.54
+    },
+    {
+      "state": "SE",
+      "total_orders": 350,
+      "unique_customers": 342,
+      "total_revenue_brl": 75246.25,
+      "late_delivery_pct": 15.22,
+      "avg_delivery_days": 21.52
+    },
+    {
+      "state": "TO",
+      "total_orders": 280,
+      "unique_customers": 273,
+      "total_revenue_brl": 61485.33,
+      "late_delivery_pct": 12.77,
+      "avg_delivery_days": 17.66
+    },
+    {
+      "state": "RO",
+      "total_orders": 253,
+      "unique_customers": 240,
+      "total_revenue_brl": 60866.2,
+      "late_delivery_pct": 2.88,
+      "avg_delivery_days": 19.37
+    },
+    {
+      "state": "AM",
+      "total_orders": 148,
+      "unique_customers": 143,
+      "total_revenue_brl": 27966.93,
+      "late_delivery_pct": 4.14,
+      "avg_delivery_days": 26.43
+    },
+    {
+      "state": "AC",
+      "total_orders": 81,
+      "unique_customers": 77,
+      "total_revenue_brl": 19680.62,
+      "late_delivery_pct": 3.75,
+      "avg_delivery_days": 21.04
+    },
+    {
+      "state": "AP",
+      "total_orders": 68,
+      "unique_customers": 67,
+      "total_revenue_brl": 16262.8,
+      "late_delivery_pct": 4.48,
+      "avg_delivery_days": 27.19
+    },
+    {
+      "state": "RR",
+      "total_orders": 46,
+      "unique_customers": 45,
+      "total_revenue_brl": 10064.62,
+      "late_delivery_pct": 12.2,
+      "avg_delivery_days": 29.39
+    }
+  ],
+  "payment_methods": [
+    {
+      "primary_payment_type": "credit_card",
+      "order_count": 74985,
+      "total_payment_brl": 12558979.82,
+      "avg_max_installments": 3.55
+    },
+    {
+      "primary_payment_type": "boleto",
+      "order_count": 19803,
+      "total_payment_brl": 2886055.33,
+      "avg_max_installments": 1.0
+    },
+    {
+      "primary_payment_type": "voucher",
+      "order_count": 3170,
+      "total_payment_brl": 405970.4,
+      "avg_max_installments": 1.15
+    },
+    {
+      "primary_payment_type": "debit_card",
+      "order_count": 1546,
+      "total_payment_brl": 230198.25,
+      "avg_max_installments": 1.03
+    },
+    {
+      "primary_payment_type": "not_defined",
+      "order_count": 3,
+      "total_payment_brl": 0.0,
+      "avg_max_installments": 1.0
+    },
+    {
+      "primary_payment_type": "unknown",
+      "order_count": 1,
+      "total_payment_brl": 0.0,
+      "avg_max_installments": 0.0
+    }
+  ],
+  "customer_segments": [
+    {
+      "customer_segment": "one_time",
+      "unique_customers": 90984,
+      "segment_revenue_brl": 13119984.63,
+      "avg_ltv_brl": 144.2
+    },
+    {
+      "customer_segment": "vip",
+      "unique_customers": 1412,
+      "segment_revenue_brl": 2020380.09,
+      "avg_ltv_brl": 1430.86
+    },
+    {
+      "customer_segment": "repeat",
+      "unique_customers": 2586,
+      "segment_revenue_brl": 671103.97,
+      "avg_ltv_brl": 259.51
+    }
+  ],
+  "pipeline_logs": [
+    {
+      "run_id": "e2e_20261212T083051Z_b8fa07",
+      "pipeline_name": "e2e_local_pipeline",
+      "stage": "load_warehouse",
+      "status": "SUCCESS",
+      "records_processed": 348328,
+      "records_quarantined": 0,
+      "quarantine_pct": 0.0,
+      "duration_sec": 2.757,
+      "error_message": null,
+      "executed_at": "2026-12-12T08:32:12.189005+00:00"
+    },
+    {
+      "run_id": "e2e_20261212T083051Z_b8fa07",
+      "pipeline_name": "e2e_local_pipeline",
+      "stage": "gold_build",
+      "status": "SUCCESS",
+      "records_processed": 348328,
+      "records_quarantined": 0,
+      "quarantine_pct": 0.0,
+      "duration_sec": 35.037,
+      "error_message": null,
+      "executed_at": "2026-12-12T08:32:09.430562+00:00"
+    },
+    {
+      "run_id": "e2e_20261212T083051Z_b8fa07",
+      "pipeline_name": "e2e_local_pipeline",
+      "stage": "spark_structured_streaming",
+      "status": "SUCCESS",
+      "records_processed": 5,
+      "records_quarantined": 0,
+      "quarantine_pct": 0.0,
+      "duration_sec": 0.597,
+      "error_message": null,
+      "executed_at": "2026-12-12T08:31:34.394266+00:00"
+    },
+    {
+      "run_id": "e2e_20261212T083051Z_b8fa07",
+      "pipeline_name": "e2e_local_pipeline",
+      "stage": "streaming_consumer",
+      "status": "SUCCESS",
+      "records_processed": 35,
+      "records_quarantined": 0,
+      "quarantine_pct": 0.0,
+      "duration_sec": 0.009,
+      "error_message": null,
+      "executed_at": "2026-12-12T08:31:33.795357+00:00"
+    },
+    {
+      "run_id": "e2e_20261212T083051Z_b8fa07",
+      "pipeline_name": "e2e_local_pipeline",
+      "stage": "silver_transform",
+      "status": "SUCCESS",
+      "records_processed": 569695,
+      "records_quarantined": 8,
+      "quarantine_pct": 0.0014,
+      "duration_sec": 21.382,
+      "error_message": null,
+      "executed_at": "2026-12-12T08:31:33.780342+00:00"
+    },
+    {
+      "run_id": "e2e_20261212T083051Z_b8fa07",
+      "pipeline_name": "e2e_local_pipeline",
+      "stage": "bronze_parquet",
+      "status": "SUCCESS",
+      "records_processed": 1550922,
+      "records_quarantined": 0,
+      "quarantine_pct": 0.0,
+      "duration_sec": 18.957,
+      "error_message": null,
+      "executed_at": "2026-12-12T08:31:12.397714+00:00"
+    },
+    {
+      "run_id": "e2e_20261212T083051Z_b8fa07",
+      "pipeline_name": "e2e_local_pipeline",
+      "stage": "batch_ingestion",
+      "status": "SUCCESS",
+      "records_processed": 1550922,
+      "records_quarantined": 0,
+      "quarantine_pct": 0.0,
+      "duration_sec": 2.14,
+      "error_message": null,
+      "executed_at": "2026-12-12T08:30:53.438657+00:00"
+    }
+  ],
+  "dq_report": {
+    "run_date": "2026-12-11",
+    "generated_at_utc": "2026-12-12T08:31:33.348497+00:00",
+    "total_valid_rows": 569695,
+    "total_quarantined_rows": 8,
+    "overall_quarantine_pct": 0.0014,
+    "max_quarantine_pct_threshold": 5.0,
+    "entities": [
+      {
+        "entity": "orders",
+        "valid_rows": 99433,
+        "quarantined_rows": 8,
+        "quarantine_pct": 0.008
+      },
+      {
+        "entity": "customers",
+        "valid_rows": 99441,
+        "quarantined_rows": 0,
+        "quarantine_pct": 0.0
+      },
+      {
+        "entity": "order_items",
+        "valid_rows": 112650,
+        "quarantined_rows": 0,
+        "quarantine_pct": 0.0
+      },
+      {
+        "entity": "order_payments",
+        "valid_rows": 103886,
+        "quarantined_rows": 0,
+        "quarantine_pct": 0.0
+      },
+      {
+        "entity": "order_reviews",
+        "valid_rows": 99224,
+        "quarantined_rows": 0,
+        "quarantine_pct": 0.0
+      },
+      {
+        "entity": "products",
+        "valid_rows": 32951,
+        "quarantined_rows": 0,
+        "quarantine_pct": 0.0
+      },
+      {
+        "entity": "sellers",
+        "valid_rows": 3095,
+        "quarantined_rows": 0,
+        "quarantine_pct": 0.0
+      },
+      {
+        "entity": "geolocation",
+        "valid_rows": 19015,
+        "quarantined_rows": 0,
+        "quarantine_pct": 0.0
+      }
+    ]
+  },
+  "quarantine_sample": [
+    {
+      "order_id": "20edc82cf5400ce95e1afacc25798b31",
+      "customer_id": "28c37425f1127d887d7337f284080a0f",
+      "order_status": "delivered",
+      "quarantine_reason": "delivered_missing_delivery_timestamp"
+    },
+    {
+      "order_id": "2d1e2d5bf4dc7227b3bfebb81328c15f",
+      "customer_id": "ec05a6d8558c6455f0cbbd8a420ad34f",
+      "order_status": "delivered",
+      "quarantine_reason": "delivered_missing_delivery_timestamp"
+    },
+    {
+      "order_id": "2ebdfc4f15f23b91474edf87475f108e",
+      "customer_id": "29f0540231702fda0cfdee0a310f11aa",
+      "order_status": "delivered",
+      "quarantine_reason": "delivered_missing_delivery_timestamp"
+    },
+    {
+      "order_id": "ab7c89dc1bf4a1ead9d6ec1ec8968a84",
+      "customer_id": "dd1b84a7286eb4524d52af4256c0ba24",
+      "order_status": "delivered",
+      "quarantine_reason": "delivered_missing_delivery_timestamp"
+    },
+    {
+      "order_id": "2d858f451373b04fb5c984a1cc2defaf",
+      "customer_id": "e08caf668d499a6d643dafd7c5cc498a",
+      "order_status": "delivered",
+      "quarantine_reason": "delivered_missing_delivery_timestamp"
+    },
+    {
+      "order_id": "0d3268bad9b086af767785e3f0fc0133",
+      "customer_id": "4f1d63d35fb7c8999853b2699f5c7649",
+      "order_status": "delivered",
+      "quarantine_reason": "delivered_missing_delivery_timestamp"
+    },
+    {
+      "order_id": "e69f75a717d64fc5ecdfae42b2e8e086",
+      "customer_id": "cfda40ca8dd0a5d486a9635b611b398a",
+      "order_status": "delivered",
+      "quarantine_reason": "delivered_missing_delivery_timestamp"
+    },
+    {
+      "order_id": "f5dd62b788049ad9fc0526e3ad11a097",
+      "customer_id": "5e89028e024b381dc84a13a3570decb4",
+      "order_status": "delivered",
+      "quarantine_reason": "delivered_missing_delivery_timestamp"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Commerce Data Engineering Platform | Live Analytics</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <span class="badge">PySpark · dbt · Airflow · AWS S3 &amp; Kinesis</span>
+        <h1>Real-Time &amp; Batch E-Commerce Data Platform</h1>
+        <p class="subtitle">
+          Medallion Lakehouse (1,550,922 Olist Batch Rows + Simulated Kinesis Stream)
+        </p>
+      </div>
+      <div class="controls">
+        <select id="sourceFilter" aria-label="Filter by source system">
+          <option value="all">All Sources (Batch + Stream)</option>
+          <option value="olist_batch">olist_batch Only</option>
+          <option value="kinesis_stream">kinesis_stream Only</option>
+        </select>
+        <button id="emitOrderBtn" class="btn-primary">+ Emit Live Stream Order</button>
+        <a
+          class="btn-secondary"
+          href="https://github.com/Madhusmita111/DataEngineering"
+          target="_blank"
+          rel="noopener noreferrer"
+        >GitHub Repo</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <span class="kpi-label">Total Orders (Gold)</span>
+        <strong class="kpi-value" id="kpiOrders">--</strong>
+        <span class="kpi-sub" id="kpiOrdersSub">--</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Total Payment Volume</span>
+        <strong class="kpi-value" id="kpiRevenue">--</strong>
+        <span class="kpi-sub" id="kpiAov">--</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Delivery SLA (Late %)</span>
+        <strong class="kpi-value" id="kpiLatePct">--</strong>
+        <span class="kpi-sub" id="kpiAvgDays">--</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Data Quality Quarantine</span>
+        <strong class="kpi-value" id="kpiQuarantine">--</strong>
+        <span class="kpi-sub" id="kpiQuarantineSub">--</span>
+      </div>
+    </section>
+
+    <section class="card stream-banner" id="streamFeedCard" hidden>
+      <div class="card-header">
+        <h2>Live Simulated Kinesis Stream Feed (Browser Session)</h2>
+        <span class="pill-live">STREAM ACTIVE</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Source</th>
+              <th>State</th>
+              <th>Status</th>
+              <th>Payment Type</th>
+              <th>Total (BRL)</th>
+              <th>Timestamp</th>
+            </tr>
+          </thead>
+          <tbody id="streamFeedBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="charts-grid">
+      <div class="card span-2">
+        <div class="card-header">
+          <h2>Monthly Revenue &amp; Order Trend</h2>
+          <span class="meta">Peak: Nov 2017 (7,543 orders · R$ 1,194,747.97)</span>
+        </div>
+        <div class="chart-box">
+          <canvas id="monthlyChart"></canvas>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Top Product Categories (GMV BRL)</h2>
+          <span class="meta">English translated in Silver</span>
+        </div>
+        <div class="chart-box">
+          <canvas id="categoryChart"></canvas>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Top Brazilian States (Orders &amp; Late %)</h2>
+          <span class="meta">Deduplicated geolocation dims</span>
+        </div>
+        <div class="chart-box">
+          <canvas id="stateChart"></canvas>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Customer RFM Segments</h2>
+          <span class="meta">Grouped by customer_unique_id</span>
+        </div>
+        <div class="chart-box">
+          <canvas id="segmentChart"></canvas>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Payment Method Mix</h2>
+          <span class="meta">Primary payment per order</span>
+        </div>
+        <div class="chart-box">
+          <canvas id="paymentChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="two-col">
+      <div class="card">
+        <div class="card-header">
+          <h2>Pipeline Run Audit Log</h2>
+          <span class="meta">Latest local E2E execution</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Stage</th>
+                <th>Status</th>
+                <th>Processed</th>
+                <th>Quarantined</th>
+                <th>Duration</th>
+              </tr>
+            </thead>
+            <tbody id="auditBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Quarantine Inspector (Rejected Rows)</h2>
+          <span class="meta">Isolated instead of silent drop</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Order ID</th>
+                <th>Status</th>
+                <th>Quarantine Reason</th>
+              </tr>
+            </thead>
+            <tbody id="quarantineBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <h2>Platform Architecture</h2>
+        <span class="meta">Local Zero-Cost Dev + AWS Upgrade Path</span>
+      </div>
+      <img
+        src="assets/architecture.svg"
+        alt="End-to-End E-Commerce Data Engineering Architecture"
+        class="arch-img"
+      />
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>
+      Built by Madhusmita · Data sourced from Olist Brazilian E-Commerce + Kinesis Order Simulator ·
+      <a href="https://github.com/Madhusmita111/DataEngineering" target="_blank" rel="noopener noreferrer">Source Code &amp; Docs</a>
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
