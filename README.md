@@ -1,8 +1,10 @@
 # Real-Time & Batch E-Commerce Data Engineering Platform
 
+**Live Interactive Dashboard:** https://dataengineering-dashboard-app.vercel.app/
+
 ![Architecture Diagram](docs/architecture.svg)
 
-End-to-end cloud data engineering platform ingesting batch historical e-commerce data (Olist Brazilian E-Commerce, 1,550,922 raw records) and simulated real-time order events, processing them through a Medallion (Bronze / Silver / Gold + Quarantine) architecture on AWS & PySpark, modelling a star schema with dbt, orchestrating with Apache Airflow, and serving analytics for Power BI.
+End-to-end cloud data engineering platform ingesting batch historical e-commerce data (Olist Brazilian E-Commerce, 1,550,922 raw records) and simulated real-time order events, processing them through a Medallion (Bronze / Silver / Gold + Quarantine) architecture on AWS & PySpark, modelling a star schema with dbt, orchestrating with Apache Airflow, and serving analytics via a live web dashboard and Power BI.
 
 ## Architecture Overview
 
@@ -15,17 +17,17 @@ Streaming (Simulator) ──► streaming_producer.py (Kinesis)   ──► Cons
                                                          Apache Airflow (Docker) + Monitoring
 ```
 
-See [architecture.md](file:///e:/DataEngineering/docs/architecture.md), [er_diagram.md](file:///e:/DataEngineering/docs/er_diagram.md), and [data_dictionary.md](file:///e:/DataEngineering/docs/data_dictionary.md).
+See [architecture.md](docs/architecture.md), [er_diagram.md](docs/er_diagram.md), [data_dictionary.md](docs/data_dictionary.md), and [interview_guide.md](docs/interview_guide.md).
 
-## Verified Results (Measured Locally on Full Olist Dataset)
+## Verified Results (Measured Locally on Full Olist Dataset + Stream)
 
 - **Raw records ingested**: **1,550,922** rows across 9 Olist tables (`2016-09-04` to `2018-10-17`)
 - **Geolocation deduplication**: Compressed **1,000,163** raw zip records to **19,015** unique zip prefixes (eliminating join fan-out)
-- **Data Quality & Quarantine**: Quarantined **8** delivered orders missing customer delivery timestamps (`0.0080%` of orders; `0.0014%` overall), leaving **99,433** valid orders and **112,642** order items in Gold
-- **Baseline Business KPIs** ([bi_metrics_summary.json](file:///e:/DataEngineering/docs/bi_metrics_summary.json)):
-  - **Delivered SLA**: `7,826 / 96,470` late deliveries (**8.11%**), average delivery time **12.56 days**
-  - **Top category**: `health_beauty` (**R$ 1,441,248.07** GMV across `8,836` orders)
-  - **Top state**: `SP` (`41,739` orders, **R$ 5,997,042.04**)
+- **Data Quality & Quarantine**: Quarantined **8** delivered orders missing customer delivery timestamps (`0.0080%` of orders; `0.0014%` overall), leaving **99,433** valid batch orders unified with **75** simulated streaming orders (**99,508** total Gold orders and **112,717** order items)
+- **Baseline Business KPIs** ([bi_metrics_summary.json](docs/bi_metrics_summary.json)):
+  - **Delivered SLA**: `7,826 / 96,478` late deliveries (**8.11%**), average delivery time **12.56 days**
+  - **Top category**: `health_beauty` (**R$ 1,448,294.82** GMV across `8,841` orders)
+  - **Top state**: `SP` (`41,761` orders, **R$ 6,016,805.20**)
   - **Peak month**: `2017-11` (`7,543` orders, **R$ 1,194,747.97**)
 
 ## Quick Start
@@ -63,5 +65,6 @@ docker compose -f infrastructure/docker-compose.yml up -d
 - **Linter**: `.\.venv\Scripts\ruff.exe check .`
 - **Unit & Integration Tests**: `.\.venv\Scripts\python.exe -m pytest -v`
 - **dbt Project Parse**: `.\.venv\Scripts\python.exe -m dbt.cli.main parse --project-dir dbt --profiles-dir dbt --target postgres`
-- **CI Workflow**: [.github/workflows/ci.yml](file:///e:/DataEngineering/.github/workflows/ci.yml)
-- **AWS Infrastructure (Terraform)**: [infrastructure/main.tf](file:///e:/DataEngineering/infrastructure/main.tf)
+- **CI Workflow**: [.github/workflows/ci.yml](.github/workflows/ci.yml)
+- **AWS Infrastructure (Terraform)**: [infrastructure/main.tf](infrastructure/main.tf)
+- **Live Web Dashboard**: [dashboard-app/](dashboard-app/index.html) -> https://dataengineering-dashboard-app.vercel.app/
